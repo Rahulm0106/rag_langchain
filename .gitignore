@@ -1,3 +1,4 @@
 .rag/
 
 data/pdf/*.pdf
+.env
